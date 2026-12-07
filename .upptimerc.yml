@@ -101,8 +101,9 @@ status-website:
   themeUrl: https://status.oncloud.at/oncloud.css?v=3
   introTitle: "Service status"
   introMessage: "Live availability of the apps, services and websites run by OnCloud.at. Every check runs every five minutes from outside the network."
-  # Single-page status site: no navigation links (an empty list renders none).
-  navbar: []
+  navbar:
+    - title: Status
+      href: /
   metaTags:
     - name: description
       content: "Live availability of the apps, services and websites run by OnCloud.at."
