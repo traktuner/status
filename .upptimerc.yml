@@ -18,57 +18,57 @@ sites:
   - name: Encrypted Memories
     slug: encrypted-memories
     url: https://memories.oncloud.at/
-    icon: https://status.oncloud.at/icons/encrypted-memories.svg?v=2
+    icon: https://status.oncloud.at/icons/encrypted-memories.svg?v=3
   - name: Encrypted Memories · Smart Search models
     slug: encrypted-memories-models
     url: https://models.oncloud.at/catalog-v1.json
-    icon: https://status.oncloud.at/icons/encrypted-memories.svg?v=2
+    icon: https://status.oncloud.at/icons/encrypted-memories.svg?v=3
     __dangerous__body_down_if_text_missing: '"models"'
 
   # Self-hosted services (URLs are repository secrets)
   - name: Sign-in
     slug: sign-in
     url: $SITE_SIGNIN_URL
-    icon: https://status.oncloud.at/icons/sign-in.svg?v=2
+    icon: https://status.oncloud.at/icons/sign-in.svg?v=3
     __dangerous__body_down_if_text_missing: '"issuer"'
   - name: Photos
     slug: photos
     url: $SITE_PHOTOS_URL
-    icon: https://status.oncloud.at/icons/photos.svg?v=2
+    icon: https://status.oncloud.at/icons/photos.svg?v=3
     __dangerous__body_down_if_text_missing: "pong"
   - name: Files
     slug: files
     url: $SITE_FILES_URL
-    icon: https://status.oncloud.at/icons/files.svg?v=2
+    icon: https://status.oncloud.at/icons/files.svg?v=3
     __dangerous__body_down_if_regex_missing: '"maintenance":\s*false'
   - name: Backup
     slug: backup
     check: "tcp-ping"
     url: $SITE_BACKUP_HOST
     port: $SITE_BACKUP_PORT
-    icon: https://status.oncloud.at/icons/backup.svg?v=2
+    icon: https://status.oncloud.at/icons/backup.svg?v=3
 
   # Public websites
   - name: am Jauerling
     slug: am-jauerling
     url: https://amjauerling.at/
-    icon: https://status.oncloud.at/icons/am-jauerling.svg?v=2
+    icon: https://status.oncloud.at/icons/am-jauerling.svg?v=3
   - name: am Jauerling · Christbaum
     slug: am-jauerling-christbaum
     url: https://christbaum.amjauerling.at/
-    icon: https://status.oncloud.at/icons/am-jauerling.svg?v=2
+    icon: https://status.oncloud.at/icons/am-jauerling.svg?v=3
   - name: am Jauerling · Massage
     slug: am-jauerling-massage
     url: https://massage.amjauerling.at/
-    icon: https://status.oncloud.at/icons/am-jauerling.svg?v=2
+    icon: https://status.oncloud.at/icons/am-jauerling.svg?v=3
   - name: Pferde helfen Menschen
     slug: pferde-helfen-menschen
     url: https://pferde-helfen-menschen.at/
-    icon: https://status.oncloud.at/icons/pferde-helfen-menschen.png?v=2
+    icon: https://status.oncloud.at/icons/pferde-helfen-menschen.png?v=3
   - name: Baumschule Frank
     slug: baumschule-frank
     url: https://www.baumschule-frank.com/
-    icon: https://status.oncloud.at/icons/baumschule-frank.png?v=2
+    icon: https://status.oncloud.at/icons/baumschule-frank.png?v=3
 
 secrets:
   - SITE_SIGNIN_URL
@@ -93,12 +93,12 @@ status-website:
   name: OnCloud Status
   # Branding: OnCloud horizontal logo (switches colors for light and dark),
   # OnCloud avatar as favicon, OnCloud theme with light and dark mode.
-  logoUrl: https://status.oncloud.at/logo.svg?v=2
+  logoUrl: https://status.oncloud.at/logo.svg?v=3
   logoHref: https://status.oncloud.at/
   hideNavTitle: true
-  faviconSvg: https://status.oncloud.at/favicon.svg?v=2
-  favicon: https://status.oncloud.at/favicon.png?v=2
-  themeUrl: https://status.oncloud.at/oncloud.css?v=2
+  faviconSvg: https://status.oncloud.at/favicon.svg?v=3
+  favicon: https://status.oncloud.at/favicon.png?v=3
+  themeUrl: https://status.oncloud.at/oncloud.css?v=3
   introTitle: "Service status"
   introMessage: "Live availability of the apps, services and websites run by OnCloud.at. Every check runs every five minutes from outside the network."
   navbar:
