@@ -1,0 +1,6 @@
+# Project traps
+
+- Put a self-hosted service's complete URL in one secret (`url: $SITE_X_URL`). Upptime copies the unresolved config text into public issues, so `https://id.$DOMAIN` published every subdomain label of the old repo. Affects `.upptimerc.yml`.
+- Give every site an explicit `icon`. Without it the status page loads the favicon through a favicon service URL that contains the real hostname. Affects `.upptimerc.yml`.
+- Point `tcp-ping` at a hostname that is not proxied by Cloudflare. A proxied hostname never opens the UrBackup client port, so the old Backup check stayed down. Affects `SITE_BACKUP_HOST`.
+- Check the final URL and a health payload, not a redirect or a login page. Redirect hosts and Cloudflare Access hosts only prove that the edge answers. Affects `.upptimerc.yml`.

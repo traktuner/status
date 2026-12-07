@@ -1,0 +1,102 @@
+# Upptime configuration for status.oncloud.at
+#
+# Rules for this repository (Upptime copies config text into public issues):
+# - A self-hosted service uses one secret per complete URL. Never write its
+#   host, subdomain, path or port in this file.
+# - A self-hosted service names its function, not its software.
+# - Every site sets `icon`. Without it the status page loads the favicon
+#   through a favicon service with the real hostname in the URL.
+# - `secrets` is the complete allowlist of secrets that Upptime may read.
+# - Check the final URL, not a redirect, and check each origin once.
+owner: traktuner
+repo: status
+
+sites:
+  # Encrypted Memories (public, referenced by the app and its website)
+  - name: Encrypted Memories
+    slug: encrypted-memories
+    url: https://memories.oncloud.at/
+    icon: https://status.oncloud.at/icons/encrypted-memories.svg
+  - name: Encrypted Memories · Smart Search models
+    slug: encrypted-memories-models
+    url: https://models.oncloud.at/catalog-v1.json
+    icon: https://status.oncloud.at/icons/encrypted-memories.svg
+    __dangerous__body_down_if_text_missing: '"models"'
+
+  # Self-hosted services (URLs are repository secrets)
+  - name: Sign-in
+    slug: sign-in
+    url: $SITE_SIGNIN_URL
+    icon: https://status.oncloud.at/icons/sign-in.svg
+    __dangerous__body_down_if_text_missing: '"issuer"'
+  - name: Photos
+    slug: photos
+    url: $SITE_PHOTOS_URL
+    icon: https://status.oncloud.at/icons/photos.svg
+    __dangerous__body_down_if_text_missing: "pong"
+  - name: Files
+    slug: files
+    url: $SITE_FILES_URL
+    icon: https://status.oncloud.at/icons/files.svg
+    __dangerous__body_down_if_regex_missing: '"maintenance":\s*false'
+  - name: Backup
+    slug: backup
+    check: "tcp-ping"
+    url: $SITE_BACKUP_HOST
+    port: $SITE_BACKUP_PORT
+    icon: https://status.oncloud.at/icons/backup.svg
+
+  # Public websites
+  - name: am Jauerling
+    slug: am-jauerling
+    url: https://amjauerling.at/
+    icon: https://status.oncloud.at/icons/am-jauerling.svg
+  - name: am Jauerling · Christbaum
+    slug: am-jauerling-christbaum
+    url: https://christbaum.amjauerling.at/
+    icon: https://status.oncloud.at/icons/am-jauerling.svg
+  - name: am Jauerling · Massage
+    slug: am-jauerling-massage
+    url: https://massage.amjauerling.at/
+    icon: https://status.oncloud.at/icons/am-jauerling.svg
+  - name: Pferde helfen Menschen
+    slug: pferde-helfen-menschen
+    url: https://pferde-helfen-menschen.at/
+    icon: https://status.oncloud.at/icons/pferde-helfen-menschen.png
+  - name: Baumschule Frank
+    slug: baumschule-frank
+    url: https://www.baumschule-frank.com/
+    icon: https://status.oncloud.at/icons/baumschule-frank.png
+
+secrets:
+  - SITE_SIGNIN_URL
+  - SITE_PHOTOS_URL
+  - SITE_FILES_URL
+  - SITE_BACKUP_HOST
+  - SITE_BACKUP_PORT
+  - NOTIFICATION_EMAIL
+  - NOTIFICATION_EMAIL_FROM
+  - NOTIFICATION_EMAIL_TO
+  - NOTIFICATION_EMAIL_SMTP
+  - NOTIFICATION_EMAIL_SMTP_PORT
+  - NOTIFICATION_EMAIL_SMTP_HOST
+  - NOTIFICATION_EMAIL_SMTP_USERNAME
+  - NOTIFICATION_EMAIL_SMTP_PASSWORD
+
+assignees:
+  - traktuner
+
+status-website:
+  cname: status.oncloud.at
+  logoUrl: https://status.oncloud.at/logo.svg
+  faviconSvg: https://status.oncloud.at/logo.svg
+  theme: night
+  name: OnCloud Status
+  introTitle: "Service status"
+  introMessage: "Live availability of the apps, services and websites run by OnCloud.at. Checked every five minutes from GitHub-hosted runners."
+  navbar:
+    - title: Status
+      href: /
+  robotsText: "User-agent: *\nAllow: /"
+
+# See https://upptime.js.org/docs/configuration
