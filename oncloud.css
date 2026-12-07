@@ -1,0 +1,248 @@
+/*
+ * OnCloud theme for Upptime (loaded through status-website.themeUrl).
+ * Brand: Carbon #17191D, Iris #817AA8, action #6F688F, light #F7F8FA.
+ * Upptime loads global.css after this file, so overrides use an `html`
+ * prefix or !important where Upptime sets component-scoped styles.
+ */
+
+:root {
+  color-scheme: light;
+  --oc-carbon: #17191d;
+  --oc-iris: #817aa8;
+  --oc-action: #6f688f;
+  --oc-action-hover: #625c80;
+  --oc-bg: #f7f8fa;
+  --oc-bg-glow: rgba(129, 122, 168, 0.16);
+  --oc-surface: #ffffff;
+  --oc-surface-hover: #fbfbfd;
+  --oc-border: #e4e2ec;
+  --oc-text: #17191d;
+  --oc-muted: #5d6170;
+  --oc-shadow: 0 1px 2px rgba(23, 25, 29, 0.04), 0 8px 24px rgba(23, 25, 29, 0.05);
+  --oc-up: #2f9e6e;
+  --oc-down: #e5484d;
+  --oc-degraded: #e3a008;
+
+  /* Upptime theme variables */
+  --body-background-color: var(--oc-bg);
+  --body-text-color: var(--oc-text);
+  --card-background-color: var(--oc-surface);
+  --card-border-color: var(--oc-border);
+  --nav-background-color: rgba(247, 248, 250, 0.78);
+  --nav-border-bottom-color: var(--oc-border);
+  --nav-current-border-bottom-color: var(--oc-iris);
+  --down-border-left-color: var(--oc-down);
+  --down-background-color: #fdecee;
+  --degraded-border-left-color: var(--oc-degraded);
+  --up-border-left-color: var(--oc-up);
+  --tag-color: #ffffff;
+  --tag-up-background-color: var(--oc-up);
+  --tag-down-background-color: var(--oc-down);
+  --tag-degraded-background-color: var(--oc-degraded);
+  --change-background-color: rgba(129, 122, 168, 0.22);
+  --error-button-border-color: var(--oc-action);
+  --error-button-background-color: var(--oc-action);
+  --error-button-color: #ffffff;
+  --submit-button-border-color: var(--oc-action);
+  --submit-button-background-color: var(--oc-action);
+  --submit-button-color: #ffffff;
+  --code-color: var(--oc-text);
+  --code-background-color: #eeedf4;
+  --graph-opacity: 0.38;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --oc-bg: #0f1115;
+    --oc-bg-glow: rgba(129, 122, 168, 0.22);
+    --oc-surface: #171b21;
+    --oc-surface-hover: #1b2028;
+    --oc-border: #262b34;
+    --oc-text: #f4f7fb;
+    --oc-muted: #a7afbd;
+    --oc-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.25);
+    --oc-up: #3fb984;
+    --oc-down: #f06a6f;
+    --oc-degraded: #f2b441;
+    --nav-background-color: rgba(15, 17, 21, 0.72);
+    --down-background-color: #3a1519;
+    --tag-color: #0f1115;
+    --code-background-color: #232833;
+    --graph-opacity: 0.55;
+  }
+}
+
+/* Page */
+html body {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(1100px 520px at 50% -180px, var(--oc-bg-glow), transparent 70%),
+    var(--oc-bg) !important;
+  background-attachment: fixed !important;
+}
+::selection {
+  background: rgba(129, 122, 168, 0.35);
+}
+html body a {
+  text-underline-offset: 0.2em;
+}
+html body main a:not(.error-button) {
+  color: inherit;
+}
+
+/* Navigation */
+html body nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  backdrop-filter: saturate(160%) blur(14px);
+}
+html body nav .logo {
+  gap: 0.75rem;
+}
+html body nav .logo img {
+  height: 1.9rem !important;
+  margin-right: 0 !important;
+  border-radius: 0 !important;
+}
+html body nav .logo::after {
+  content: "Status";
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--oc-iris);
+  border: 1px solid color-mix(in srgb, var(--oc-iris) 45%, transparent);
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+}
+html body nav ul a {
+  font-weight: 500;
+  color: var(--oc-muted);
+}
+html body nav ul a[aria-current] {
+  color: var(--oc-text);
+}
+
+/* Header */
+html body main > header h1 {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+html body main > header p.lead {
+  color: var(--oc-muted);
+  font-size: 1.05rem;
+  max-width: 38rem;
+}
+html body h2 {
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+html body h3 {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 1;
+  color: var(--oc-muted);
+}
+
+/* Cards */
+html body article {
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  box-shadow: var(--oc-shadow);
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+html body article + article {
+  margin-top: 0.6rem;
+}
+html body article.up,
+html body article.down,
+html body article.degraded {
+  border-left-width: 3px;
+}
+html body article.link:hover {
+  transform: translateY(-1px);
+  background-color: var(--oc-surface-hover);
+  border-color: color-mix(in srgb, var(--oc-iris) 55%, var(--oc-border));
+}
+html body article h4 {
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin-bottom: 0.35rem;
+}
+html body article .icon {
+  height: 1.6rem !important;
+  width: 1.6rem;
+  object-fit: contain;
+  border-radius: 7px;
+  margin-right: 0.6rem !important;
+  transform: translateY(-0.08rem) !important;
+}
+html body article > div {
+  color: var(--oc-muted);
+  font-size: 0.92rem;
+}
+html body article .data {
+  color: var(--oc-text);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+html body article.graph {
+  background-size: auto 100% !important;
+}
+
+/* Period switch */
+html body form.r {
+  background: var(--oc-surface);
+  border: 1px solid var(--oc-border);
+  border-radius: 999px;
+  padding: 0.2rem;
+  box-shadow: var(--oc-shadow);
+}
+html body form.r label {
+  display: inline-block;
+  margin-left: 0 !important;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--oc-muted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+html body form.r input:checked + label {
+  font-weight: 600 !important;
+  background: var(--oc-action);
+  color: #ffffff;
+}
+
+/* Tags */
+html body .tag {
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.28rem 0.65rem;
+}
+
+/* Footer */
+html body footer {
+  color: var(--oc-muted);
+  font-size: 0.85rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body article,
+  html body form.r label {
+    transition: none;
+  }
+  html body article.link:hover {
+    transform: none;
+  }
+}
