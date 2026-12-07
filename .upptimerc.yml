@@ -88,15 +88,29 @@ assignees:
 
 status-website:
   cname: status.oncloud.at
-  logoUrl: https://status.oncloud.at/logo.svg
-  faviconSvg: https://status.oncloud.at/logo.svg
-  theme: night
   name: OnCloud Status
+  # Branding: OnCloud horizontal logo (switches colors for light and dark),
+  # OnCloud avatar as favicon, OnCloud theme with light and dark mode.
+  logoUrl: https://status.oncloud.at/logo.svg
+  logoHref: https://status.oncloud.at/
+  hideNavTitle: true
+  faviconSvg: https://status.oncloud.at/favicon.svg
+  favicon: https://status.oncloud.at/favicon.png
+  themeUrl: https://status.oncloud.at/oncloud.css
   introTitle: "Service status"
-  introMessage: "Live availability of the apps, services and websites run by OnCloud.at. Checked every five minutes from GitHub-hosted runners."
+  introMessage: "Live availability of the apps, services and websites run by OnCloud.at. Every check runs every five minutes from outside the network."
   navbar:
     - title: Status
       href: /
+  metaTags:
+    - name: description
+      content: "Live availability of the apps, services and websites run by OnCloud.at."
+    - name: color-scheme
+      content: "light dark"
   robotsText: "User-agent: *\nAllow: /"
+
+i18n:
+  liveStatus: Services
+  footer: "OnCloud.at · This page is [open source]($REPO), powered by [Upptime](https://upptime.js.org)"
 
 # See https://upptime.js.org/docs/configuration
