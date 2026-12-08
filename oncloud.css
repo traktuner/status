@@ -110,6 +110,15 @@ html body nav .logo img {
   margin-right: 0 !important;
   border-radius: 0 !important;
 }
+/* The page picks the logo file. An SVG in <img> does not reliably see the
+   page's dark mode (iOS WebKit renders it light), so logo.svg is static
+   Carbon and dark mode paints logo-dark.svg instead. */
+@media (prefers-color-scheme: dark) {
+  html body nav .logo img {
+    object-position: -9999px 0;
+    background: url("logo-dark.svg?v=4") left center / contain no-repeat;
+  }
+}
 html body nav .logo::after {
   content: "Status";
   font-size: 0.72rem;
