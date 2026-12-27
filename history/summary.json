@@ -59,11 +59,11 @@
     "icon": "https://status.oncloud.at/icons/photos.svg?v=4",
     "slug": "photos",
     "status": "down",
-    "uptime": "99.40%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "98.34%",
-    "uptimeMonth": "99.40%",
-    "uptimeYear": "99.40%",
+    "uptime": "99.02%",
+    "uptimeDay": "92.54%",
+    "uptimeWeek": "97.28%",
+    "uptimeMonth": "99.02%",
+    "uptimeYear": "99.02%",
     "time": 680,
     "timeDay": 652,
     "timeWeek": 682,
@@ -71,7 +71,7 @@
     "timeYear": 680,
     "dailyMinutesDown": {
       "2026-12-24": 167,
-      "2026-12-27": 0
+      "2026-12-27": 107
     }
   },
   {
