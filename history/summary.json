@@ -58,20 +58,20 @@
     "url": "$SITE_PHOTOS_URL",
     "icon": "https://status.oncloud.at/icons/photos.svg?v=4",
     "slug": "photos",
-    "status": "down",
-    "uptime": "99.02%",
-    "uptimeDay": "92.54%",
-    "uptimeWeek": "97.28%",
-    "uptimeMonth": "99.02%",
-    "uptimeYear": "99.02%",
-    "time": 680,
-    "timeDay": 652,
-    "timeWeek": 682,
-    "timeMonth": 680,
-    "timeYear": 680,
+    "status": "up",
+    "uptime": "98.55%",
+    "uptimeDay": "83.23%",
+    "uptimeWeek": "95.95%",
+    "uptimeMonth": "98.55%",
+    "uptimeYear": "98.55%",
+    "time": 676,
+    "timeDay": 608,
+    "timeWeek": 667,
+    "timeMonth": 676,
+    "timeYear": 676,
     "dailyMinutesDown": {
       "2026-12-24": 167,
-      "2026-12-27": 107
+      "2026-12-27": 242
     }
   },
   {
